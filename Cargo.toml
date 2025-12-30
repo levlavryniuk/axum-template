@@ -1,5 +1,5 @@
 [package]
-name = "axum-template"
+name = "cloud-server"
 version = "0.1.0"
 edition = "2024"
 
@@ -22,9 +22,9 @@ tracing-subscriber = { version = "0.3", features = [
 tower-http = { version = "0.6", features = ["trace", "cors"] }
 secrecy = { version = "0.10", features = ["serde"] }
 uuid = { version = "1.18.0", features = ["serde", "v4"] }
-sqlorm = { version = "0.4.24", features = ["chrono", "postgres", "uuid"] }
+sqlorm = { version = "0.8.2", features = ["chrono", "postgres", "uuid"] }
 chrono = { version = "0.4.41", features = ["serde"] }
 thiserror = "2.0"
 async-trait = "0.1.89"
-axum-extra = { version = "0.10", features = ["cookie"] }
+axum-extra = { version = "0.12", features = ["cookie"] }
 time = "0.3"
